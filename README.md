@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> 本账号已停止更新。LingDaWork 灵搭及全部 DSH 插件已迁至 **[@lingdawork](https://github.com/lingdawork)**，主仓：[lingdawork/LingDaWork](https://github.com/lingdawork/LingDaWork)。
+> This account is no longer maintained. Everything moved to **[@lingdawork](https://github.com/lingdawork)**.
+
 # 灵搭 · lingda-ai
 
 做 AI 基础设施里「看不见但要命」的那一层：**花了多少钱、预算还剩多少、改坏了能不能退回去、出了问题能不能复盘**。
